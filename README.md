@@ -10,7 +10,7 @@
   <img src="./assets/evaluation.svg" height="30" alt="Speech Evaluation">
 </p>
 
-**AI Engineer at Vyvo Labs** · Two years building text-to-speech systems.
+**AI Engineer at Vyvo Labs** · Over a year building text-to-speech systems.
 
 **[Hugging Face](https://huggingface.co/Aynursusuz)** &nbsp; / &nbsp; **[LinkedIn](https://www.linkedin.com/in/aynur-susuz/)** &nbsp; / &nbsp; **[Email](mailto:aynur.susuz.5561@gmail.com)**
 
